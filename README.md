@@ -7,6 +7,9 @@ The APIs are fully tested using **Postman** and documented using **Swagger**.
 ---
 
 ## Features
+**Authentication**
+  - User Signup
+  - User Signin/Login
 - **Custom Validation**
   - Customer Name: at least 2 characters
   - Contact Number: exactly 10 digits
