@@ -1,4 +1,4 @@
-# CustomerManagementApp
+# CustomerManagementApplication
 
 ## Description
 A **Java-based Customer Management Application** that allows users to perform **CRUD operations** with **custom validation**, **user-defined exceptions**, and **database persistence**.  
